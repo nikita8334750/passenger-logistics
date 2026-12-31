@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="180" viewBox="0 0 1040 180" role="img" aria-label="Passenger routes">
+<rect width="1040" height="180" rx="18" fill="#101c30"/>
+<g font-family="Verdana, sans-serif">
+<text x="48" y="61" fill="#60d2ff" font-size="18" letter-spacing="3">PYTHON · HTTP · JSON</text>
+<text x="46" y="126" fill="#f7faff" font-size="50" font-weight="bold">Passenger routes</text>
+</g>
+<path d="M0 80H80Q95 80 108 60L123 35Q137 15 153 15H290 M0 15H60Q75 15 95 35L140 74Q150 84 170 84H290 M225 15L260 84" transform="translate(682 40)" stroke="#60d2ff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+</svg>
