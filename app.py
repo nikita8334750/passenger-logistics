@@ -557,7 +557,7 @@ def render_page() -> str:
 <div class='container'>
   <section class='hero'>
     <h1>Навигационный центр перевозок</h1>
-    <p>Продвинутая навигация + самовосстановление: система лечит себя при сбоях и продолжает работу.</p>
+    <p>Найдите рейс, сравните пересадки и проверьте доступные места.</p>
     <div class='metrics'>
       <div class='metric'>Рейсов <b id='m-routes'>0</b></div>
       <div class='metric'>Свободных мест <b id='m-seats'>0</b></div>
@@ -567,23 +567,23 @@ def render_page() -> str:
       <div class='metric'>Конверсия <b id='m-conversion'>0%</b></div>
     </div>
     <div class='hero-visual'>
-      <img src='https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=1600&q=80' alt='Пассажирский транспорт на маршруте'>
+      <img onerror="this.parentElement.hidden=true" src='https://images.unsplash.com/photo-1494412651409-8963ce7935a7?auto=format&fit=crop&w=1600&q=80' alt='Пассажирский транспорт на маршруте'>
     </div>
     <div class='photo-grid' id='photo-gallery'>
       <div class='photo-card'>
-        <img src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1200&q=80' alt='Автобус на трассе'>
+        <img onerror="this.parentElement.hidden=true" src='https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=1200&q=80' alt='Автобус на трассе'>
         <p>Надёжные междугородние рейсы</p>
       </div>
       <div class='photo-card'>
-        <img src='https://images.unsplash.com/photo-1502920917128-1aa500764ce7?auto=format&fit=crop&w=1200&q=80' alt='Дорога и логистика'>
+        <img onerror="this.parentElement.hidden=true" src='https://images.unsplash.com/photo-1502920917128-1aa500764ce7?auto=format&fit=crop&w=1200&q=80' alt='Дорога и логистика'>
         <p>Гибкая логистика и прогнозирование</p>
       </div>
       <div class='photo-card'>
-        <img src='https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80' alt='Комфорт для пассажиров'>
+        <img onerror="this.parentElement.hidden=true" src='https://images.unsplash.com/photo-1515169067868-5387ec356754?auto=format&fit=crop&w=1200&q=80' alt='Комфорт для пассажиров'>
         <p>Комфорт и сервис для пассажиров</p>
       </div>
       <div class='photo-card'>
-        <img src='https://images.unsplash.com/photo-1473396413399-6717e31f5e0b?auto=format&fit=crop&w=1200&q=80' alt='Передача посылок'>
+        <img onerror="this.parentElement.hidden=true" src='https://images.unsplash.com/photo-1473396413399-6717e31f5e0b?auto=format&fit=crop&w=1200&q=80' alt='Передача посылок'>
         <p>Безопасная отправка передачек</p>
       </div>
     </div>
@@ -728,7 +728,7 @@ def render_page() -> str:
   </section>
 
   <section id='enterprise' class='card' style='margin-top:12px'>
-    <h2>Enterprise-уровень (уровень проекта за $1M)</h2>
+    <h2>Enterprise-уровень</h2>
     <div class='site-nav'>
       <a href='#dashboard'>Операционный центр</a><a href='#actions'>Управление</a><a href='#enterprise'>Enterprise</a><a href='#support'>Support</a>
     </div>
@@ -1022,7 +1022,7 @@ class LogisticsHandler(BaseHTTPRequestHandler):
 
 
 def run() -> None:
-    host, port = "0.0.0.0", 8080
+    host, port = "127.0.0.1", 8080
     server = HTTPServer((host, port), LogisticsHandler)
     print(f"Сервер запущен: http://{host}:{port}")
     server.serve_forever()
