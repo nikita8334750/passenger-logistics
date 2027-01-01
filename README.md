@@ -6,6 +6,17 @@
 
 [Исходный код](app.py) · [Скачать ZIP](https://github.com/nikita8334750/passenger-logistics/archive/refs/heads/main.zip) · [Каталог проектов](https://github.com/nikita8334750/project-lab)
 
+[![CI](https://github.com/nikita8334750/passenger-logistics/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/nikita8334750/passenger-logistics/actions/workflows/ci.yml) · [MIT](LICENSE) · [Релизы](https://github.com/nikita8334750/passenger-logistics/releases)
+
+## Как это работает
+
+```mermaid
+flowchart LR
+    A["Города"] --> B["поиск маршрута"] --> C["рейсы"] --> D["бронирование"]
+```
+
+После запуска откройте [табло](http://localhost:8080) и сравните маршруты. [Состояние сервера](http://localhost:8080/api/health) доступно в формате JSON.
+
 ## Локальная демонстрация
 
 Из корня проекта запустите сервер Python 3.
